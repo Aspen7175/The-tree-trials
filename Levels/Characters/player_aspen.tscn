@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c4opmvsdqkou3"]
+
+[ext_resource type="Script" uid="uid://cx0dffu34b18c" path="res://Levels/Characters/player_aspen.gd" id="1_hfmy2"]
+[ext_resource type="Texture2D" uid="uid://b5kikdq6u6b8f" path="res://Placeholder Art/tTT placeholders/Aspen tree placeholder.png" id="1_yiw4n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6cden"]
+size = Vector2(101, 100)
+
+[node name="PlayerAspen" type="CharacterBody2D" unique_id=829066881]
+script = ExtResource("1_hfmy2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=791576806]
+position = Vector2(0.99999624, 1.3422687e-06)
+scale = Vector2(0.050495047, 0.049504943)
+texture = ExtResource("1_yiw4n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1886322850]
+position = Vector2(1.5, 0)
+shape = SubResource("RectangleShape2D_6cden")
